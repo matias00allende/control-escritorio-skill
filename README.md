@@ -42,6 +42,19 @@ hook. Windows-MCP es opcional.
 
 ## Instalación
 
+Como plugin de Claude Code, desde una sesión:
+
+```
+/plugin marketplace add matias00allende/claude-code-skills-toolkit
+/plugin install control-escritorio@matias-allende
+```
+
+El plugin instala solo la skill, que se invoca como
+`/control-escritorio:control-escritorio`; el hook de Windows-MCP se registra a
+mano, como en el paso 2.
+
+Por copia:
+
 1. Copiar la carpeta `control-escritorio/` a
    `%USERPROFILE%\.claude\skills\control-escritorio\`.
 2. Opcional, si se usa Windows-MCP: copiar `hooks/mcp_desktop_guard.py` a
